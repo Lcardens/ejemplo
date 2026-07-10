@@ -1,0 +1,32 @@
+{
+  "name": "base-con-autenticacion",
+  "version": "1.0.0",
+  "description": "Aplicacion base sencilla con autenticacion JWT usando Node 22, Express y MongoDB",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "jwt",
+    "auth",
+    "base"
+  ],
+  "author": "Jairo Nino",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.20.1"
+  }
+}
